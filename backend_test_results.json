@@ -1,0 +1,191 @@
+{
+  "timestamp": "2025-10-08T09:53:12.184096",
+  "total_tests": 16,
+  "passed_tests": 16,
+  "failed_tests": 0,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test_name": "User Registration",
+      "status": "PASS",
+      "details": "User created with ID: 2aeb73ea-bd07-4322-903f-ae8ffb787031",
+      "response_data": {
+        "id": "2aeb73ea-bd07-4322-903f-ae8ffb787031",
+        "email": "test@msme.com",
+        "name": "Test User",
+        "business_name": "Test MSME"
+      }
+    },
+    {
+      "test_name": "User Login",
+      "status": "PASS",
+      "details": "Login successful, token received",
+      "response_data": {
+        "user_id": "2aeb73ea-bd07-4322-903f-ae8ffb787031"
+      }
+    },
+    {
+      "test_name": "Get Profile",
+      "status": "PASS",
+      "details": "Profile data: {'id': '2aeb73ea-bd07-4322-903f-ae8ffb787031', 'email': 'test@msme.com', 'name': 'Test User', 'business_name': 'Test MSME'}",
+      "response_data": {
+        "id": "2aeb73ea-bd07-4322-903f-ae8ffb787031",
+        "email": "test@msme.com",
+        "name": "Test User",
+        "business_name": "Test MSME"
+      }
+    },
+    {
+      "test_name": "Create Product",
+      "status": "PASS",
+      "details": "Product created with ID: aca5e583-5578-48f3-9567-d080545a331d",
+      "response_data": {
+        "id": "aca5e583-5578-48f3-9567-d080545a331d",
+        "name": "Test Widget",
+        "sku": "TW001",
+        "category": "Electronics",
+        "quantity": 50,
+        "reorder_level": 10,
+        "price": 29.99,
+        "user_id": "2aeb73ea-bd07-4322-903f-ae8ffb787031",
+        "last_updated": "2025-10-08T09:52:58.962361Z"
+      }
+    },
+    {
+      "test_name": "Get Inventory",
+      "status": "PASS",
+      "details": "Retrieved 1 products",
+      "response_data": {
+        "product_count": 1
+      }
+    },
+    {
+      "test_name": "Update Product",
+      "status": "PASS",
+      "details": "Product updated successfully",
+      "response_data": {
+        "id": "aca5e583-5578-48f3-9567-d080545a331d",
+        "name": "Updated Test Widget",
+        "sku": "TW001-UPDATED",
+        "category": "Electronics",
+        "quantity": 75,
+        "reorder_level": 15,
+        "price": 34.99,
+        "user_id": "2aeb73ea-bd07-4322-903f-ae8ffb787031",
+        "last_updated": "2025-10-08T09:52:59.044538Z"
+      }
+    },
+    {
+      "test_name": "Create Transaction",
+      "status": "PASS",
+      "details": "Transaction created: sale of 5 units",
+      "response_data": {
+        "id": "55081f02-8b51-426d-97ec-460229caf6dc",
+        "product_id": "aca5e583-5578-48f3-9567-d080545a331d",
+        "product_name": "Updated Test Widget",
+        "type": "sale",
+        "quantity": 5,
+        "amount": 174.95000000000002,
+        "user_id": "2aeb73ea-bd07-4322-903f-ae8ffb787031",
+        "date": "2025-10-08T09:52:59.081164Z"
+      }
+    },
+    {
+      "test_name": "Get Transactions",
+      "status": "PASS",
+      "details": "Retrieved 1 transactions",
+      "response_data": {
+        "transaction_count": 1
+      }
+    },
+    {
+      "test_name": "Low Stock Alerts",
+      "status": "PASS",
+      "details": "Found 0 low stock alerts",
+      "response_data": {
+        "alerts": [],
+        "count": 0
+      }
+    },
+    {
+      "test_name": "Dashboard Stats",
+      "status": "PASS",
+      "details": "Stats: {'total_products': 1, 'inventory_value': 2449.3, 'low_stock_alerts': 0, 'total_sales': 174.95}",
+      "response_data": {
+        "total_products": 1,
+        "inventory_value": 2449.3,
+        "low_stock_alerts": 0,
+        "total_sales": 174.95
+      }
+    },
+    {
+      "test_name": "Create Review",
+      "status": "PASS",
+      "details": "Review created with rating 4/5",
+      "response_data": {
+        "id": "f1b84f58-c874-4d86-8e69-b88208f22517",
+        "product_id": "aca5e583-5578-48f3-9567-d080545a331d",
+        "product_name": "Updated Test Widget",
+        "rating": 4,
+        "comment": "Great product, works as expected!",
+        "user_id": "2aeb73ea-bd07-4322-903f-ae8ffb787031",
+        "date": "2025-10-08T09:52:59.242101Z"
+      }
+    },
+    {
+      "test_name": "Get Reviews",
+      "status": "PASS",
+      "details": "Retrieved 1 reviews",
+      "response_data": {
+        "review_count": 1
+      }
+    },
+    {
+      "test_name": "Risk Assessment",
+      "status": "PASS",
+      "details": "Risk score: 2.0/10, Analysis: Risk score based on 1 reviews with average rating ...",
+      "response_data": {
+        "product_id": "aca5e583-5578-48f3-9567-d080545a331d",
+        "product_name": "Updated Test Widget",
+        "risk_score": 2.0,
+        "analysis": "Risk score based on 1 reviews with average rating 4.0/5. Low risk - product performing well.",
+        "factors": [
+          "Strong customer satisfaction"
+        ]
+      }
+    },
+    {
+      "test_name": "Sales Forecast",
+      "status": "PASS",
+      "details": "Predicted sales: 2 units, Insights: Given the very limited historical sales data of ju...",
+      "response_data": {
+        "product_id": "aca5e583-5578-48f3-9567-d080545a331d",
+        "product_name": "Updated Test Widget",
+        "current_sales": 5,
+        "predicted_sales": 2,
+        "forecast_period": "Next 30 days",
+        "insights": "Given the very limited historical sales data of just 5 units sold over a single transaction, predicting future sales is challenging. However, considering the current stock of 70 units, it appears that there is potential for modest sales next month, especially if marketing efforts are enhanced or if the product is introduced through more transactions. The low sales volume suggests that customer interest may be minimal, indicating a need for strategies to stimulate demand."
+      }
+    },
+    {
+      "test_name": "AI Recommendations",
+      "status": "PASS",
+      "details": "Received 5 recommendations",
+      "response_data": {
+        "recommendations": [
+          "Here are five specific business recommendations for your MSME:",
+          "**Optimize Stock Levels**: Since you currently have high stock (1 product) and no low stock items, consider analyzing the sales velocity of this product. If recent transactions indicate low turnover, aim to optimize stock levels by reducing order quantities or introducing a just-in-time inventory system to avoid excess holding costs.",
+          "**Diversify Product Range**: With only one product in your inventory, the business faces a significant risk if demand for that product decreases. Research and identify complementary or related products to introduce. This diversification can help attract a broader customer base and enhance sales opportunities.",
+          "**Enhance Sales Presence**: Since there has been only one recent transaction, developing a strong online presence may be essential. Invest in digital marketing strategies, such as social media campaigns or search engine optimization (SEO), to increase visibility and drive customer engagement, which can lead to more transactions.",
+          "**Implement Customer Feedback Loops**: Actively seek customer feedback on your sole product. This can involve post-purchase surveys or direct outreach. Use this information to make informed adjustments to your inventory strategy, product features, or marketing approach, ensuring that you remain aligned with customer preferences and needs."
+        ]
+      }
+    },
+    {
+      "test_name": "Delete Product",
+      "status": "PASS",
+      "details": "Product deleted successfully",
+      "response_data": null
+    }
+  ]
+}
